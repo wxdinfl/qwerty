@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecogo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f3f3f3;
+    }
+
+    header {
+      height: 100vh;
+      background: url(/kitajskie-motoczikly-960.jpg);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+      color: white;
+    }
+
+    .overlay {
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.45);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 90px;
+    }
+
+    .logo {
+      font-size: 34px;
+      font-weight: bold;
+    }
+
+    .logo .eco {
+      color: #63e62f;
+    }
+
+    .logo .go {
+      color: white;
+      font-style: italic;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 35px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      font-size: 15px;
+    }
+
+    .hero {
+      text-align: center;
+      margin-top: 140px;
+    }
+
+    .hero h1 {
+      font-size: 70px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      line-height: 1.7;
+    }
+
+    .arrow {
+      margin-top: 40px;
+      font-size: 40px;
+    }
+
+    .section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 950px;
+    }
+
+    .left {
+      background: white;
+      position: relative;
+      padding-top: 100px;
+    }
+
+    .text-block {
+      margin-left: 170px;
+    }
+
+    .text-block h2 {
+      font-size: 54px;
+      line-height: 1.2;
+      margin-bottom: 30px;
+    }
+
+    .text-block p {
+      color: #666;
+      line-height: 1.8;
+      max-width: 420px;
+    }
+
+    .photo {
+      width: 540px;
+      height: 300px;
+      margin-top: 70px;
+      margin-left: 167px;
+      background: url(/kitajskie-motoczikly-960.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .stats {
+      display: flex;
+      gap: 90px;
+      margin-top: 35px;
+      margin-left: 150px;
+    }
+
+    .stats h3 {
+      font-size: 52px;
+      font-weight: 300;
+      margin-left: 20px;
+    }
+
+    .stats span {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .right {
+      background: white;
+      position: relative;
+    }
+
+    .green-box {
+      width: 100%;
+      height: 620px;
+      position: absolute;
+      top: 0;
+      left: 0;
+      background: url(/kitajskie-motoczikly-960.jpg) center/cover no-repeat;
+    }
+
+    .green-box::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(99, 230, 47, 0.65);
+      mix-blend-mode: multiply;
+      pointer-events: none;
+    }
+
+    .small-photo {
+      width: 240px;
+      height: 170px;
+      border-radius: 10px;
+      position: absolute;
+      top: -50px;
+      left: 140px;
+      background: url(/kitajskie-motoczikly-960.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+
+    .bottom {
+      height: 520px;
+      background: url(/kitajskie-motoczikly-960.jpg);
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .bottom-overlay {
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.55);
+      display: flex;
+      align-items: center;
+    }
+
+    .bottom-text {
+      margin-left: 100px;
+      color: white;
+    }
+
+    .bottom-text h2 {
+      font-size: 60px;
+      line-height: 1.1;
+      color: #63e62f;
+      margin-bottom: 30px;
+    }
+
+    .bottom-text p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 35px;
+    }
+
+    .btn-static {
+      display: inline-block;
+      padding: 16px 34px;
+      background: rgba(9, 255, 0, 0.116);
+      color: rgb(30, 255, 0);
+      border-radius: 5px;
+      backdrop-filter: blur(4px);
+      cursor: default;
+      pointer-events: none;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="overlay">
+      <nav>
+        <div class="logo">
+          <span class="eco">Eco</span><span class="go">go</span>
+        </div>
+        <ul>
+          <li><a href="#">О электроскутере</a></li>
+          <li><a href="#">Тест-драйв</a></li>
+          <li><a href="#">Питание</a></li>
+          <li><a href="#">Модели</a></li>
+          <li><a href="#">🛒</a></li>
+        </ul>
+      </nav>
+      <div class="hero">
+        <h1>Будущее здесь!</h1>
+        <p>
+          Чистая производительность без загрязнения окружающей среды.<br> Езда по городу еще никогда не была лучше для
+          планеты
+        </p>
+        <div class="arrow">↓</div>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="left">
+      <div class="text-block">
+        <h2>Ездить умнее<br> с каждым днем</h2>
+        <p>
+          Конструкция мотороллера надежна, вдохновленная электрическими гоночными автомобилями, обеспечивает новый
+          уровень устойчивости и управляемости.
+        </p>
+      </div>
+
+      <div class="photo"></div>
+
+      <div class="stats">
+        <div>
+          <h3>4.2</h3>
+          <span>секунды до 50 км/ч</span>
+        </div>
+        <div>
+          <h3>95</h3>
+          <span>км/ч макс скорость</span>
+        </div>
+        <div>
+          <h3>0</h3>
+          <span>вредной эмиссии</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="green-box"></div>
+      <div class="small-photo"></div>
+    </div>
+  </section>
+
+  <section class="bottom">
+    <div class="bottom-overlay">
+      <div class="bottom-text">
+        <h2>Заряжен<br> и готов для вас!</h2>
+        <p>
+          Испытайте самое естественное управление,<br> которое только можно представить.<br> Город станет продолжением
+          вас
+        </p>
+        <div class="btn-static">ЗАПИСАТЬСЯ НА ТЕСТ-ДРАЙВ</div>
+      </div>
+    </div>
+  </section>
+</body>
+
+</html>
